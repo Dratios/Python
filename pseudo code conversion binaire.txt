@@ -1,0 +1,22 @@
+var
+	nb, nbvaleurs, n, quotient, reste : entier
+Tableau T[] en numérique
+
+Début 
+	Afficher "Saisissez votre nombre à convertir en binaire : "
+	Saisir nb
+	n=-1
+	Tant que nb > nbvaleurs :
+		n=n+1
+		nbvaleurs = 2**n
+	Fin Tant que
+	Redim T[n-1]
+	quotient=nb
+	Tant que quotient != 0:
+		reste = quotient MOD 2
+		T[n-1] = reste 
+		quotient = quotient DIV 2
+		n=n-1
+	Fin Tant que 
+	Afficher "Voici votre nombre en binaire ", T[]
+Fin 

@@ -1,0 +1,26 @@
+ Tableaux : Fibo[], Binet[], Diff[], réels
+ Variables
+	taille, nb1, nb2, bin, Nombre Entier
+ 
+ Début
+	Afficher "Entrez la taille de vos vecteurs : "
+	Saisir taille
+	redim Fibo[taille-1], Binet[taille-1], Binet[taille-1]
+	nb1=1
+	nb2=2
+	Pour i <-- 0 à taille-1:
+		somme = nb1+nb2
+		Fibo[taille-1]=somme
+		nb1=nb2
+		nb2=somme
+		
+		bin = (((1+5^(-1/2))/2)^(i+1))/5^(-1/2)
+		Binet[taille-1] = bin
+		
+		Diff[taille-1] = |somme-bin|
+		
+	Pour i <-- 0 à taille-1:
+		Afficher "Valeur ", i+1, " : ", Fibo[i], Binet[i], Diff[i]
+		
+Fin
+		
